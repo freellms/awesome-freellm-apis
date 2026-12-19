@@ -31,10 +31,10 @@ Get key: [console.groq.com/keys](https://console.groq.com/keys) — no credit ca
 ```
 Base URL:  https://openrouter.ai/api/v1
 API Key:   sk-or-v1-your_openrouter_key
-Models:    openai/gpt-oss-120b:free, google/gemini-2.5-flash:free, qwen/qwen3-coder:free
+Models:    nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-super-120b-a12b:free, poolside/laguna-m.1:free
 ```
 
-Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys) — 35+ free models.
+Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys) — 22 free models, free tier 1K RPD after a one-time $10 top-up.
 
 ### NVIDIA NIM
 

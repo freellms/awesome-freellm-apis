@@ -1,72 +1,62 @@
 # Claude Code (cc) — Free LLMs API Config
 
-Point Claude Code at any free OpenAI-compatible backend in 30 seconds.
+Use Claude Code with a free LLM backend via an Anthropic-compatible endpoint.
 
 ## How It Works
 
-Claude Code reads `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN` from the environment. When you set them to a free provider, cc routes API calls through that backend instead of Anthropic's paid API.
+Claude Code reads `ANTHROPIC_BASE_URL` and `ANTHROPIC_AUTH_TOKEN` from the environment and talks to the **Anthropic Messages API** — not the OpenAI Chat Completions API. That means an OpenAI-only free provider (Groq, NVIDIA NIM, Cloudflare Workers AI, SiliconFlow, …) will **not** work by simply pasting its OpenAI base URL here: the request formats don't match.
+
+To get Claude Code onto a free backend you need either:
+
+1. **An Anthropic-compatible endpoint** — OpenRouter exposes one natively (recommended, config below), or
+2. **A local translation proxy** — run an Anthropic→OpenAI proxy on your machine and point Claude Code at that instead.
 
 ## Quick Config
 
-### Groq (fastest inference, no credit card)
+### OpenRouter (recommended — native Anthropic-compatible endpoint, 22 free models)
 
 ```bash
-export ANTHROPIC_BASE_URL="https://api.groq.com/openai/v1"
-export ANTHROPIC_AUTH_TOKEN="gsk_your_groq_api_key"
-```
-
-Get your key at [console.groq.com/keys](https://console.groq.com/keys). Recommended model: `llama-3.3-70b-versatile`, `qwen-3-32b`.
-
-### NVIDIA NIM (no daily token cap)
-
-```bash
-export ANTHROPIC_BASE_URL="https://integrate.api.nvidia.com/v1"
-export ANTHROPIC_AUTH_TOKEN="nvapi-your_nvidia_key"
-```
-
-Get your key at [build.nvidia.com](https://build.nvidia.com/settings/api-keys). Recommended model: `meta/llama-3.3-70b-instruct`, `deepseek-ai/deepseek-r1`.
-
-### OpenRouter (35+ free models, single key)
-
-```bash
-export ANTHROPIC_BASE_URL="https://openrouter.ai/api/v1"
+export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
 export ANTHROPIC_AUTH_TOKEN="sk-or-v1-your_openrouter_key"
+export ANTHROPIC_API_KEY=""   # must be empty — otherwise it overrides the token above
 ```
 
-Get your key at [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys). Recommended model: `openai/gpt-oss-120b:free`, `google/gemini-2.5-flash:free`.
+Get your key at [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys).
 
-### Cloudflare Workers AI (10K requests/day free)
+- **Billing note:** OpenRouter's Anthropic-compatible endpoint requires a **one-time $10 top-up** on your account. After that, `:free` models on the free tier allow **1K RPD**.
+- **Free models to try** (from the [Best Free Models](../README.md#best-free-models-by-provider) table): `nvidia/nemotron-3-ultra-550b-a55b:free`, `nvidia/nemotron-3-super-120b-a12b:free`, `poolside/laguna-m.1:free`.
+
+### OpenAI-only free providers (Groq, NVIDIA NIM, Cloudflare Workers AI, SiliconFlow, …)
+
+These providers don't expose an Anthropic-compatible endpoint, so they can't be used by Claude Code directly. If you want to route Claude Code through one of them, put a local Anthropic→OpenAI translation proxy in front of it (for example LiteLLM or claude-code-router), then point Claude Code at the proxy:
 
 ```bash
-export ANTHROPIC_BASE_URL="https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1"
-export ANTHROPIC_AUTH_TOKEN="your_cloudflare_api_token"
+# Example: point Claude Code at a local proxy that translates Anthropic → OpenAI
+export ANTHROPIC_BASE_URL="http://127.0.0.1:4000"
+export ANTHROPIC_AUTH_TOKEN="proxy-key"
+export ANTHROPIC_API_KEY=""
 ```
 
-### SiliconFlow (best latency for China-based users)
-
-```bash
-export ANTHROPIC_BASE_URL="https://api.siliconflow.cn/v1"
-export ANTHROPIC_AUTH_TOKEN="sk-your_siliconflow_key"
-```
-
-Get your key at [cloud.siliconflow.cn](https://cloud.siliconflow.cn/account/ak). Recommended model: `Qwen/Qwen3-Coder-480B-A35B-Instruct`.
+The proxy itself is configured with the provider's OpenAI-compatible base URL and API key (e.g. Groq `https://api.groq.com/openai/v1`, key from [console.groq.com/keys](https://console.groq.com/keys)).
 
 ## Persistent Config
 
 Add to your shell profile (`~/.zshrc` or `~/.bashrc`):
 
 ```bash
-# Free LLMs API backend for Claude Code
-export ANTHROPIC_BASE_URL="https://api.groq.com/openai/v1"
-export ANTHROPIC_AUTH_TOKEN="gsk_your_key_here"
+# Free LLM backend for Claude Code — OpenRouter Anthropic-compatible endpoint
+export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
+export ANTHROPIC_AUTH_TOKEN="sk-or-v1-your_key_here"
+export ANTHROPIC_API_KEY=""
 ```
 
 ## Caveats
 
-- Claude Code expects tools/capabilities that not all free backends support. If you hit errors, try a more capable model (Llama 3.3 70B+ or DeepSeek R1).
-- The "Claude" model name shown in cc is cosmetic — you're actually using whichever model you configure.
-- Free tiers have rate limits. Groq: 14,400 RPD. NVIDIA NIM: 40 RPM. OpenRouter: 50 RPD (free tier).
+- Claude Code expects the **Anthropic Messages API**; only Anthropic-compatible endpoints (or a translation proxy) work.
+- The "Claude" model name shown in Claude Code is cosmetic — requests go to whichever backend you configure.
+- Free tiers have rate limits: OpenRouter's free tier after the one-time $10 top-up is **1K RPD**; free `:free` models can be throttled or queued at peak times.
+- Pick a model with solid tool-calling support. See the [Best Free Models by Provider](../README.md#best-free-models-by-provider) table in the main README for up-to-date picks.
 
 ## More Configs
 
-Visit [freellms.org/config/claude-code/](https://freellms.org/config/claude-code/) for the interactive config generator with all 128+ free models.
+Visit [freellms.org/config/claude-code/](https://freellms.org/config/claude-code/) for the interactive config generator with all 422 free models.
