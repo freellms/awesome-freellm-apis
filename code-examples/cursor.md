@@ -34,7 +34,7 @@ API Key:   sk-or-v1-your_openrouter_key
 Models:    nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-super-120b-a12b:free, poolside/laguna-m.1:free
 ```
 
-Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys) — 22 free models, free tier 1K RPD after a one-time $10 top-up.
+Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys) — 26 free models, free tier 1K RPD after a one-time $10 top-up.
 
 ### NVIDIA NIM
 

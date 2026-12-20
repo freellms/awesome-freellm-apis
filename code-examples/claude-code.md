@@ -13,7 +13,7 @@ To get Claude Code onto a free backend you need either:
 
 ## Quick Config
 
-### OpenRouter (recommended — native Anthropic-compatible endpoint, 22 free models)
+### OpenRouter (recommended — native Anthropic-compatible endpoint, 26 free models)
 
 ```bash
 export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
@@ -59,4 +59,4 @@ export ANTHROPIC_API_KEY=""
 
 ## More Configs
 
-Visit [freellms.org/config/claude-code/](https://freellms.org/config/claude-code/) for the interactive config generator with all 422 free models.
+Visit [freellms.org/config/claude-code/](https://freellms.org/config/claude-code/) for the interactive config generator with all 426 free models.

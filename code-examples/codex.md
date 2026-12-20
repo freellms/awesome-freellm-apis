@@ -26,7 +26,7 @@ export OPENAI_API_KEY="nvapi-your_nvidia_key"
 
 Get key: [build.nvidia.com](https://build.nvidia.com/settings/api-keys). Model: `meta/llama-3.3-70b-instruct`.
 
-### OpenRouter (one key, 22 free models)
+### OpenRouter (one key, 26 free models)
 
 ```bash
 export OPENAI_BASE_URL="https://openrouter.ai/api/v1"
