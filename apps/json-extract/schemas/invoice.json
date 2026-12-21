@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Invoice",
+  "type": "object",
+  "required": ["invoice_number", "vendor", "invoice_date", "currency", "total", "line_items"],
+  "properties": {
+    "invoice_number": { "type": "string" },
+    "vendor": { "type": "string" },
+    "invoice_date": { "type": "string", "description": "ISO date YYYY-MM-DD" },
+    "due_date": { "type": ["string", "null"] },
+    "currency": { "type": "string", "description": "ISO 4217 code" },
+    "subtotal": { "type": ["number", "null"] },
+    "tax": { "type": ["number", "null"] },
+    "total": { "type": "number" },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["description", "amount"],
+        "properties": {
+          "description": { "type": "string" },
+          "amount": { "type": "number" }
+        }
+      }
+    }
+  }
+}

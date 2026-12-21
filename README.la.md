@@ -7,10 +7,9 @@
 
 <p align="center">
   <a href="https://freellms.org" target="_blank" rel="noopener"><strong>🌐 freellms.org visita</strong></a> —
-  <a href="https://freellms.org/models/" target="_blank" rel="noopener">Modela explora</a> ·
-  <a href="https://freellms.org/playground/" target="_blank" rel="noopener">Playground</a> ·
-  <a href="https://freellms.org/config/" target="_blank" rel="noopener">Configuratorem</a> ·
-  <a href="https://freellms.org/free-llm-api-keys/" target="_blank" rel="noopener">Claves API</a>
+  <a href="https://freellms.org/models" target="_blank" rel="noopener">Modela explora</a> ·
+  <a href="https://freellms.org/config" target="_blank" rel="noopener">Configuratorem</a> ·
+  <a href="https://freellms.org/free-llm-api-keys" target="_blank" rel="noopener">Claves API</a>
 </p>
 
 <p align="center">
@@ -48,7 +47,7 @@ Hoc repositorium est **index ordinatus et machinis legibilis** API LLM gratuitar
 2. **Clavem API accipe** — preme quemlibet nexum [Clavem accipe →](#index-celer--url-bases-et-claves-api), rationem crea (plerumque epistula electronica sola sufficit), et clavem tuam exscribe. Minus quam minutum capit.
 3. **Inserere** — URL basem et ID modeli exscribe, deinde in exempla [Initii celeris](#initium-celer--api-gratuita-intra-xxx-secundas-utere) infra insere.
 
-Instrumentum singulare configurare vis? <a href="https://freellms.org/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellms.org/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellms.org/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — configurationes uno clic in <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config/</a>.
+Instrumentum singulare configurare vis? <a href="https://freellms.org/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellms.org/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellms.org/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — configurationes uno clic in <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a>.
 
 
 
@@ -110,11 +109,11 @@ Plurima instrumenta evolutionis IA terminos API proprios accipiunt. Ea ad quemvi
 - **Cursor** — Optiones → Modela → Modelum adde. <a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">Gradatim →</a>
 - **Codex CLI** — pone `OPENAI_BASE_URL` et `OPENAI_API_KEY`. <a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">Gradatim →</a>
 - **OpenHuman** — `config.toml` edita. <a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">Gradatim →</a>
-- **Aider** — `.aider.conf.yml` edita. <a href="https://freellms.org/config/#aider" target="_blank" rel="noopener">Gradatim →</a>
-- **Cline** (VS Code) — optiones praebitoris API. <a href="https://freellms.org/config/#cline" target="_blank" rel="noopener">Gradatim →</a>
-- **Open WebUI** — Optiones → Coniunctiones. <a href="https://freellms.org/config/#open-webui" target="_blank" rel="noopener">Gradatim →</a>
+- **Aider** — `.aider.conf.yml` edita.
+- **Cline** (VS Code) — optiones praebitoris API.
+- **Open WebUI** — Optiones → Coniunctiones.
 
-Plures configurationes paratae ad exscribendum in <a href="https://freellms.org/config/" target="_blank" rel="noopener"><strong>freellms.org/config/</strong></a>.
+Plures configurationes paratae ad exscribendum in <a href="https://freellms.org/config" target="_blank" rel="noopener"><strong>freellms.org/config/</strong></a>.
 
 > **Omnes praebitores, URL bases, et nexus clavium API** in [Indice celere](#index-celer--url-bases-et-claves-api) infra sunt.
 
@@ -250,45 +249,45 @@ Praebitores qui credita gratuita temporibus certis renovant.
 | OpenCode Zen | glm-5.2 | `glm-5.2` | 1M | Varies |
 |  | deepseek-v4-flash | `deepseek-v4-flash` | 1M | Varies |
 |  | glm-5 | `glm-5` | 205K | Varies |
-| Cerebras | <a href="https://freellms.org/models/cerebras/llama3-1-70b/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `llama3.1-70b` | 131K | Vide praebitorem |
-|  | <a href="https://freellms.org/models/cerebras/gpt-oss-120b/" target="_blank" rel="noopener">gpt-oss-120b</a> | `gpt-oss-120b` | 131K | 5 RPM, 30K TPM, 1M TPD |
+| Cerebras | <a href="https://freellms.org/models/cerebras/llama3-1-70b" target="_blank" rel="noopener">Llama 3.1 70B</a> | `llama3.1-70b` | 131K | Vide praebitorem |
+|  | <a href="https://freellms.org/models/cerebras/gpt-oss-120b" target="_blank" rel="noopener">gpt-oss-120b</a> | `gpt-oss-120b` | 131K | 5 RPM, 30K TPM, 1M TPD |
 | Aion Labs | aion-labs-aion-3-0 | `aion-labs-aion-3-0` | 128K | 15 RPM, 20K TPD |
 |  | aion-labs-aion-3-0-mini | `aion-labs-aion-3-0-mini` | 128K | 15 RPM, 20K TPD |
 |  | aion-labs-aion-2-0 | `aion-labs-aion-2-0` | 128K | 15 RPM, 20K TPD |
-| Hugging Face | <a href="https://freellms.org/models/hugging-face/meta-llama-3-1-8b-instruct/" target="_blank" rel="noopener">Meta-Llama-3.1-8B-Instruct</a> | `meta-llama/Llama-3.1-8B-Instruct` | 128K | Creditis mensuratum |
-|  | <a href="https://freellms.org/models/hugging-face/gemma-3-4b-it/" target="_blank" rel="noopener">gemma-3-4b-it</a> | `google/gemma-3-4b-it` | 131K | Creditis mensuratum |
-|  | <a href="https://freellms.org/models/hugging-face/qwen2-5-coder-7b-instruct/" target="_blank" rel="noopener">Qwen2.5-Coder-7B-Instruct</a> | `Qwen/Qwen2.5-Coder-7B-Instruct` | 131K | Creditis mensuratum |
+| Hugging Face | <a href="https://freellms.org/models/hugging-face/meta-llama-3-1-8b-instruct" target="_blank" rel="noopener">Meta-Llama-3.1-8B-Instruct</a> | `meta-llama/Llama-3.1-8B-Instruct` | 128K | Creditis mensuratum |
+|  | <a href="https://freellms.org/models/hugging-face/gemma-3-4b-it" target="_blank" rel="noopener">gemma-3-4b-it</a> | `google/gemma-3-4b-it` | 131K | Creditis mensuratum |
+|  | <a href="https://freellms.org/models/hugging-face/qwen2-5-coder-7b-instruct" target="_blank" rel="noopener">Qwen2.5-Coder-7B-Instruct</a> | `Qwen/Qwen2.5-Coder-7B-Instruct` | 131K | Creditis mensuratum |
 | Agnes AI | agnes-3.0-flash | `agnes-3.0-flash` | 256K | Dynamic (30 RPM) |
 |  | agnes-2.5-flash | `agnes-2.5-flash` | 256K | Dynamic (30 RPM) |
 |  | agnes-video-2.5-flash | `agnes-video-2.5-flash` | 4K | 2 RPM |
-| Alibaba Cloud Model Studio | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-max/" target="_blank" rel="noopener">Qwen3-Max</a> | `qwen3-max` | 128K | Pro gradu et regione |
-|  | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-plus/" target="_blank" rel="noopener">Qwen3-Plus</a> | `qwen3-plus` | 1M | Pro gradu et regione |
-|  | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-vl-plus/" target="_blank" rel="noopener">Qwen3-VL-Plus</a> | `qwen3-vl-plus` | 128K | Pro gradu et regione |
+| Alibaba Cloud Model Studio | Qwen3-Max | `qwen3-max` | 128K | Pro gradu et regione |
+|  | Qwen3-Plus | `qwen3-plus` | 1M | Pro gradu et regione |
+|  | Qwen3-VL-Plus | `qwen3-vl-plus` | 128K | Pro gradu et regione |
 | Gonka Broker | zai-org/GLM-5.3-Flash | `zai-org-glm-5-3-flash` | 400K | ~1M tokens/month (shared, varies by model) |
 |  | deepseek-ai/DeepSeek-V4-Flash-0731 | `deepseek-ai-deepseek-v4-flash-0731` | 400K | ~1M tokens/month (shared, varies by model) |
 |  | MiniMaxAI/MiniMax-M2.7 | `minimaxai-minimax-m2-7` | 200K | ~1M tokens/month (shared, varies by model) |
-| Z AI (Zhipu AI) | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash/" target="_blank" rel="noopener">GLM-4.7-Flash</a> | `glm-4.7-flash` | 200K | 1 petitio simul |
-|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener">GLM-4.5-Flash</a> | `glm-4.5-flash` | 128K | 1 petitio simul |
-|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-6v-flash/" target="_blank" rel="noopener">GLM-4.6V-Flash</a> | `glm-4.6v-flash` | 128K | 1 petitio simul |
-| SambaNova | <a href="https://freellms.org/models/sambanova/deepseek-v3-1/" target="_blank" rel="noopener">DeepSeek-V3.1</a> | `DeepSeek-V3.1` | 128K | 20 RPM, 20 RPD, 200K TPD |
-|  | <a href="https://freellms.org/models/sambanova/deepseek-v3-2-preview/" target="_blank" rel="noopener">DeepSeek-V3.2 (Praevisum)</a> | `DeepSeek-V3.2` | 128K | 20 RPM, 20 RPD, 200K TPD |
-|  | <a href="https://freellms.org/models/sambanova/minimax-m2-7/" target="_blank" rel="noopener">MiniMax-M2.7</a> | `MiniMax-M2.7` | 128K | 20 RPM, 20 RPD, 200K TPD |
+| Z AI (Zhipu AI) | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash" target="_blank" rel="noopener">GLM-4.7-Flash</a> | `glm-4.7-flash` | 200K | 1 petitio simul |
+|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-5-flash" target="_blank" rel="noopener">GLM-4.5-Flash</a> | `glm-4.5-flash` | 128K | 1 petitio simul |
+|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-6v-flash" target="_blank" rel="noopener">GLM-4.6V-Flash</a> | `glm-4.6v-flash` | 128K | 1 petitio simul |
+| SambaNova | <a href="https://freellms.org/models/sambanova/deepseek-v3-1" target="_blank" rel="noopener">DeepSeek-V3.1</a> | `DeepSeek-V3.1` | 128K | 20 RPM, 20 RPD, 200K TPD |
+|  | <a href="https://freellms.org/models/sambanova/deepseek-v3-2-preview" target="_blank" rel="noopener">DeepSeek-V3.2 (Praevisum)</a> | `DeepSeek-V3.2` | 128K | 20 RPM, 20 RPD, 200K TPD |
+|  | <a href="https://freellms.org/models/sambanova/minimax-m2-7" target="_blank" rel="noopener">MiniMax-M2.7</a> | `MiniMax-M2.7` | 128K | 20 RPM, 20 RPD, 200K TPD |
 | SiliconFlow | XingChenAGI/Xing4.0-29B | `xingchenagi-xing4-0-29b` | N/A | Vide praebitorem |
 |  | tencent/Hunyuan-MT-7B | `tencent-hunyuan-mt-7b` | N/A | Vide praebitorem |
-| xAI | <a href="https://freellms.org/models/xai/grok-4-3/" target="_blank" rel="noopener">grok-4.3</a> | `grok-4-3` | 1M | Creditis fundatum |
-|  | <a href="https://freellms.org/models/xai/grok-4-1-fast/" target="_blank" rel="noopener">grok-4.1-fast</a> | `grok-4-1-fast` | 2M | Creditis fundatum |
-|  | <a href="https://freellms.org/models/xai/grok-3-mini/" target="_blank" rel="noopener">grok-3-mini</a> | `grok-3-mini` | 131K | Creditis fundatum |
-| Chutes.ai | <a href="https://freellms.org/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener">DeepSeek-R1</a> | `deepseek-ai/DeepSeek-R1` | 131K | Communitate sustentatum, sine limite duro |
-|  | <a href="https://freellms.org/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Communitate sustentatum, sine limite duro |
-| Glhf.chat | <a href="https://freellms.org/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Sine limite pro modelis gratuitis |
-|  | <a href="https://freellms.org/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/" target="_blank" rel="noopener">Mixtral 8x7B</a> | `mistralai/Mixtral-8x7B-Instruct-v0.1` | 32K | Sine limite pro modelis gratuitis |
-| AI21 Labs | <a href="https://freellms.org/models/ai21-labs/jamba-large-1-7/" target="_blank" rel="noopener">Jamba Large 1.7</a> | `jamba-large-1.7` | 256K | 200 RPM, 10 RPS |
-|  | <a href="https://freellms.org/models/ai21-labs/jamba-mini-2/" target="_blank" rel="noopener">Jamba Mini 2</a> | `jamba-mini-2` | 256K | 200 RPM, 10 RPS |
-| DeepSeek | <a href="https://freellms.org/models/deepseek/deepseek-chat-v3-2/" target="_blank" rel="noopener">deepseek-chat (V3.2)</a> | `deepseek-chat` | 128K | Dynamicum |
-|  | <a href="https://freellms.org/models/deepseek/deepseek-reasoner-r1/" target="_blank" rel="noopener">deepseek-reasoner (R1)</a> | `deepseek-reasoner` | 128K | Dynamicum |
-| Nscale | <a href="https://freellms.org/models/nscale/llama-3-3-70b-instruct/" target="_blank" rel="noopener">Llama-3.3-70B-Instruct</a> | `llama-3-3-70b-instruct` | 128K | Usus aequus |
-|  | <a href="https://freellms.org/models/nscale/deepseek-r1-distill-llama-70b/" target="_blank" rel="noopener">DeepSeek-R1-Distill-Llama-70B</a> | `deepseek-r1-distill-llama-70b` | 128K | Usus aequus |
-| Nebius | <a href="https://freellms.org/models/nebius/qwen3-235b-a22b/" target="_blank" rel="noopener">Qwen3-235B-A22B</a> | `Qwen/Qwen3-235B-A22B` | 128K | Pro gradu |
+| xAI | grok-4.3 | `grok-4-3` | 1M | Creditis fundatum |
+|  | grok-4.1-fast | `grok-4-1-fast` | 2M | Creditis fundatum |
+|  | grok-3-mini | `grok-3-mini` | 131K | Creditis fundatum |
+| Chutes.ai | <a href="https://freellms.org/models/chutes-ai/deepseek-ai-deepseek-r1" target="_blank" rel="noopener">DeepSeek-R1</a> | `deepseek-ai/DeepSeek-R1` | 131K | Communitate sustentatum, sine limite duro |
+|  | <a href="https://freellms.org/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Communitate sustentatum, sine limite duro |
+| Glhf.chat | <a href="https://freellms.org/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Sine limite pro modelis gratuitis |
+|  | <a href="https://freellms.org/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1" target="_blank" rel="noopener">Mixtral 8x7B</a> | `mistralai/Mixtral-8x7B-Instruct-v0.1` | 32K | Sine limite pro modelis gratuitis |
+| AI21 Labs | Jamba Large 1.7 | `jamba-large-1.7` | 256K | 200 RPM, 10 RPS |
+|  | Jamba Mini 2 | `jamba-mini-2` | 256K | 200 RPM, 10 RPS |
+| DeepSeek | deepseek-chat (V3.2) | `deepseek-chat` | 128K | Dynamicum |
+|  | deepseek-reasoner (R1) | `deepseek-reasoner` | 128K | Dynamicum |
+| Nscale | Llama-3.3-70B-Instruct | `llama-3-3-70b-instruct` | 128K | Usus aequus |
+|  | DeepSeek-R1-Distill-Llama-70B | `deepseek-r1-distill-llama-70b` | 128K | Usus aequus |
+| Nebius | Qwen3-235B-A22B | `Qwen/Qwen3-235B-A22B` | 128K | Pro gradu |
 <!-- END_BEST_MODELS -->
 
 
@@ -298,10 +297,10 @@ Praebitores qui credita gratuita temporibus certis renovant.
 | Instrumentum | Genus | Praecipua |
 |---|---|---|
 | <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> | CLI + API | Plus quam 100 modela, acceleratio GPU, terminus cum OpenAI compatibilis |
-| <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> | GUI escritorio | Quodlibet modelum GGUF, navigator internus, sine conexu |
+| <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> | GUI scriptorium | Quodlibet modelum GGUF, navigator internus, sine conexu |
 | <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a> | Machina C/C++ | Quodlibet GGUF exsequitur, paucis dependentis |
-| <a href="https://gpt4all.io" target="_blank" rel="noopener">GPT4All</a> | Applicatio escritorio | Solum CPU, GPU non requirit, fons apertus |
-| <a href="https://jan.ai" target="_blank" rel="noopener">Jan.ai</a> | Applicatio escritorio | Privatum, ChatGPT substitutum omnino locale |
+| <a href="https://gpt4all.io" target="_blank" rel="noopener">GPT4All</a> | Applicatio scriptorii | Solum CPU, GPU non requirit, fons apertus |
+| <a href="https://jan.ai" target="_blank" rel="noopener">Jan.ai</a> | Applicatio scriptorii | Privatum, ChatGPT substitutum omnino locale |
 | <a href="https://github.com/LostRuins/koboldcpp" target="_blank" rel="noopener">KoboldCpp</a> | Exsecutabile unum | Ad scripturam creativam et GGUF optimizatum |
 
 ---
@@ -313,17 +312,30 @@ Data ex freellms.org, cotidie per inspectionem API renovata.
 <!-- BEGIN_TOP_MODELS -->
 | Modelum | Praebitor | Contextus | Usus hebdomadalis |
 |---|---|---|---|
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (gratuitum)</a> | OpenRouter | 1M | 3.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (gratuitum)</a> | OpenRouter | 1M | 3.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (gratuitum)</a> | OpenRouter | 512K | 737.6B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 685.8B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (gratuitum)</a> | OpenRouter | 1M | 446.0B tokens |
-| <a href="https://freellms.org/providers/groq/" target="_blank" rel="noopener">GPT-OSS 120B</a> | Groq | 131K | 440.5B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Recursive: Flint 1.1 (gratuitum)</a> | OpenRouter | 262K | 347.3B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (gratuitum)</a> | OpenRouter | 256K | 216.8B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Recursive: Flint (gratuitum)</a> | OpenRouter | 262K | 191.9B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (gratuitum)</a> | OpenRouter | 1M | 3.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (gratuitum)</a> | OpenRouter | 1M | 3.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (gratuitum)</a> | OpenRouter | 512K | 737.6B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 685.8B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (gratuitum)</a> | OpenRouter | 1M | 446.0B tokens |
+| <a href="https://freellms.org/providers/groq" target="_blank" rel="noopener">GPT-OSS 120B</a> | Groq | 131K | 440.5B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Recursive: Flint 1.1 (gratuitum)</a> | OpenRouter | 262K | 347.3B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (gratuitum)</a> | OpenRouter | 256K | 216.8B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Recursive: Flint (gratuitum)</a> | OpenRouter | 262K | 191.9B tokens |
 <!-- END_TOP_MODELS -->
+
+## Instrumenta repositorii
+
+Tabulae supra solum ianua sunt. Repositorium etiam fasciculos datorum et exempla praebet quae cum API gratuita hic enumeratis laborant:
+
+| Instrumentum | Quid praebet | Aperi |
+|:---|:---|:---|
+| 📊 Data | `data/providers.json` et `data/models.json` — URL bases, paginae clavis, magnitudo contextus, limites et notae verificationis ex indice freellms.org | [`data/`](data/) |
+| 🧩 Matrix protocollorum | Qui praebitores Chat Completions, Responses, Gemini nativum aut API run Cloudflare adhibeant, et quo modelo quaeque series probata sit | [`docs/compatibility.md`](docs/compatibility.md) |
+| 🤖 Scientia agentis | `skills/freellms/SKILL.md` — assistentem AI docet ut quaestionibus de LLM gratuitis ex hoc repositorio respondeat | [`skills/freellms/SKILL.md`](skills/freellms/SKILL.md) |
+| 🧱 Initia framework | Novem duces: LangChain (Python et JS), LlamaIndex, LiteLLM, Pydantic AI, OpenAI Agents SDK, Vercel AI SDK, CrewAI, smolagents | [`code-examples/frameworks/`](code-examples/frameworks/README.md) |
+| 🛠️ Applicationes | Sex applicationes Python singulis fasciculis: nuntii commit, recensio codicis, notae editionis, extractio JSON, digestio RSS, quaestio in documentis | [`apps/`](apps/README.md) |
+| 📝 Documenta repositorii | Historia mutationum, dux conlationis, normae morum, politica securitatis | [`CHANGELOG.md`](CHANGELOG.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
 ---
 
@@ -331,12 +343,35 @@ Data ex freellms.org, cotidie per inspectionem API renovata.
 
 ```
 freellms/
-├── README.md              ← Index plenus praebitorum et exempla codicis
-├── code-examples/          ← Fragmenta configurationis parata ad usum
+├── README.md                    ← Index plenus praebitorum et exempla codicis
+├── README.zh-CN.md              ← Translatio Sinica simplificata
+├── README.zh-TW.md              ← Translatio Sinica traditionalis
+├── README.ja.md                 ← Translatio Iaponica
+├── README.ko.md                 ← Translatio Coreana
+├── README.es.md                 ← Translatio Hispanica
+├── README.la.md                 ← Translatio Latina
+├── data/
+│   ├── providers.json           ← Index praebitorum (URL basis, pagina clavis, gradus, protocola)
+│   └── models.json              ← Index modelorum (contextus, limites, score, verificatio)
+├── docs/
+│   └── compatibility.md         ← Matrix protocollorum (Chat Completions, Responses, Gemini…)
+├── skills/
+│   └── freellms/SKILL.md        ← Scientia agentis pro quaestionibus de LLM gratuitis
+├── code-examples/
 │   ├── claude-code.md
 │   ├── cursor.md
-│   └── codex.md
-└── LICENSE                 ← MIT
+│   ├── codex.md
+│   └── frameworks/              ← 9 initia framework (LangChain, LlamaIndex, LiteLLM…)
+├── apps/                        ← 6 applicationes simplices (commit-msg, code-review…)
+├── scripts/
+│   └── validate_repo.py         ← Examinationes consistentiae repositorii
+├── assets/                      ← Instrumenta statica (marquee logotyporum praebitorum)
+├── .github/                     ← Formulae Issue/PR, workflow et configuratio fundationis
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+└── LICENSE                      ← MIT
 ```
 
 > Pro indice structo pleno cum 330 modelis et renovationibus cotidianis, **<a href="https://freellms.org" target="_blank" rel="noopener">freellms.org</a>** visita.
@@ -407,10 +442,9 @@ Modelum huic indice pertinet si:
 ## Nexus
 
 - 🌐 **Situs**: <a href="https://freellms.org" target="_blank" rel="noopener">freellms.org</a> — quaere, compara, experire et configura
-- 🔑 **Index clavium API**: <a href="https://freellms.org/free-llm-api-keys/" target="_blank" rel="noopener">freellms.org/free-llm-api-keys/</a>
-- ⚙️ **Configurator**: <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config/</a>
-- 🎮 **Experimentum**: <a href="https://freellms.org/playground/" target="_blank" rel="noopener">freellms.org/playground/</a>
-- 📊 **Modela compara**: <a href="https://freellms.org/compare/" target="_blank" rel="noopener">freellms.org/compare/</a>
+- 🔑 **Index clavium API**: <a href="https://freellms.org/free-llm-api-keys" target="_blank" rel="noopener">freellms.org/free-llm-api-keys</a>
+- ⚙️ **Configurator**: <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a>
+- 📊 **Modela compara**: <a href="https://freellms.org/compare" target="_blank" rel="noopener">freellms.org/compare</a>
 
 ## Licentia
 

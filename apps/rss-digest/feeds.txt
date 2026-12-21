@@ -1,0 +1,5 @@
+# One feed URL per line. Lines starting with # are ignored.
+
+https://news.ycombinator.com/rss
+https://www.freecodecamp.org/news/rss/
+https://blog.python.org/feeds/posts/default?alt=rss

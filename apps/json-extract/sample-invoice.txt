@@ -1,0 +1,21 @@
+INVOICE 2026-114
+Northwind Cloud Services Ltd.
+Date: 2026-11-30    Due: 2026-12-30
+
+Bill to:
+  Acme Robotics GmbH
+  Attn: Accounts Payable
+  Werftstrasse 12, 20457 Hamburg, Germany
+  VAT: DE 812 345 678
+
+Line items
+  1. Object storage, 2 TB, Nov 2026 ................. 40.00
+  2. Egress, 1.2 TB ................................. 54.00
+  3. Support plan (Standard) ........................ 25.00
+
+Subtotal: 119.00
+VAT (19%): 22.61
+Total due: 141.61 EUR
+
+Payment within 30 days to IBAN DE00 2004 0000 0001 2345 67.
+Questions? billing@northwind-cloud.example

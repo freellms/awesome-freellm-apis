@@ -64,4 +64,4 @@ Get key: [dash.cloudflare.com](https://dash.cloudflare.com/profile/api-tokens) â
 
 ## More Configs
 
-Visit [freellms.org/config/cursor/](https://freellms.org/config/cursor/) for the interactive config generator.
+Visit [freellms.org/config/#cursor](https://freellms.org/config/#cursor) for the interactive config generator.

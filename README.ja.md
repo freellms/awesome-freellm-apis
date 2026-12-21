@@ -7,10 +7,9 @@
 
 <p align="center">
   <a href="https://freellms.org" target="_blank" rel="noopener"><strong>🌐 freellms.org を見る</strong></a> —
-  <a href="https://freellms.org/models/" target="_blank" rel="noopener">モデル一覧</a> ·
-  <a href="https://freellms.org/playground/" target="_blank" rel="noopener">プレイグラウンド</a> ·
-  <a href="https://freellms.org/config/" target="_blank" rel="noopener">設定生成</a> ·
-  <a href="https://freellms.org/free-llm-api-keys/" target="_blank" rel="noopener">APIキー</a>
+  <a href="https://freellms.org/models" target="_blank" rel="noopener">モデル一覧</a> ·
+  <a href="https://freellms.org/config" target="_blank" rel="noopener">設定生成</a> ·
+  <a href="https://freellms.org/free-llm-api-keys" target="_blank" rel="noopener">APIキー</a>
 </p>
 
 <p align="center">
@@ -48,7 +47,7 @@
 2. **APIキーを取得** — 下の [Quick Reference](#quick-reference--base-urls--api-keys) の [Get Key →] リンクをクリックして登録（ほとんどの場合メールのみ）、キーをコピー。1分かかりません。
 3. **コードに設定** — base URL + model ID をコピーして、下の [クイックスタート](#クイックスタート--30秒で無料apiを使う) の例に貼り付けるだけ。
 
-ツールの設定は？<a href="https://freellms.org/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellms.org/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellms.org/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config/</a> でワンクリック設定。
+ツールの設定は？<a href="https://freellms.org/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellms.org/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellms.org/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a> でワンクリック設定。
 
 
 
@@ -111,11 +110,11 @@ export ANTHROPIC_API_KEY=""                       # 空にする必要あり
 - **Cursor** — Settings → Models → Add Model。<a href="https://freellms.org/config/#cursor" target="_blank" rel="noopener">ステップバイステップ →</a>
 - **Codex CLI** — `OPENAI_BASE_URL` + `OPENAI_API_KEY` を設定。<a href="https://freellms.org/config/#codex" target="_blank" rel="noopener">ステップバイステップ →</a>
 - **OpenHuman** — `config.toml` を編集。<a href="https://freellms.org/config/#openhuman" target="_blank" rel="noopener">ステップバイステップ →</a>
-- **Aider** — `.aider.conf.yml` を編集。<a href="https://freellms.org/config/#aider" target="_blank" rel="noopener">ステップバイステップ →</a>
-- **Cline**（VS Code）— API provider 設定。<a href="https://freellms.org/config/#cline" target="_blank" rel="noopener">ステップバイステップ →</a>
-- **Open WebUI** — Settings → Connections。<a href="https://freellms.org/config/#open-webui" target="_blank" rel="noopener">ステップバイステップ →</a>
+- **Aider** — `.aider.conf.yml` を編集。
+- **Cline**（VS Code）— API provider 設定。
+- **Open WebUI** — Settings → Connections。
 
-さらに多くの即用設定は **<a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config/</a>** で。
+さらに多くの即用設定は **<a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a>** で。
 
 > **全プロバイダーの Base URL と APIキーリンク** は下記 [Quick Reference](#quick-reference--base-urls--api-keys) 参照。
 
@@ -243,45 +242,45 @@ export ANTHROPIC_API_KEY=""                       # 空にする必要あり
 | OpenCode Zen | glm-5.2 | `glm-5.2` | 1M | Varies |
 |  | deepseek-v4-flash | `deepseek-v4-flash` | 1M | Varies |
 |  | glm-5 | `glm-5` | 205K | Varies |
-| Cerebras | <a href="https://freellms.org/models/cerebras/llama3-1-70b/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `llama3.1-70b` | 131K | See provider |
-|  | <a href="https://freellms.org/models/cerebras/gpt-oss-120b/" target="_blank" rel="noopener">gpt-oss-120b</a> | `gpt-oss-120b` | 131K | 5 RPM, 30K TPM, 1M TPD |
+| Cerebras | <a href="https://freellms.org/models/cerebras/llama3-1-70b" target="_blank" rel="noopener">Llama 3.1 70B</a> | `llama3.1-70b` | 131K | See provider |
+|  | <a href="https://freellms.org/models/cerebras/gpt-oss-120b" target="_blank" rel="noopener">gpt-oss-120b</a> | `gpt-oss-120b` | 131K | 5 RPM, 30K TPM, 1M TPD |
 | Aion Labs | aion-labs-aion-3-0 | `aion-labs-aion-3-0` | 128K | 15 RPM, 20K TPD |
 |  | aion-labs-aion-3-0-mini | `aion-labs-aion-3-0-mini` | 128K | 15 RPM, 20K TPD |
 |  | aion-labs-aion-2-0 | `aion-labs-aion-2-0` | 128K | 15 RPM, 20K TPD |
-| Hugging Face | <a href="https://freellms.org/models/hugging-face/meta-llama-3-1-8b-instruct/" target="_blank" rel="noopener">Meta-Llama-3.1-8B-Instruct</a> | `meta-llama/Llama-3.1-8B-Instruct` | 128K | Credit-metered |
-|  | <a href="https://freellms.org/models/hugging-face/gemma-3-4b-it/" target="_blank" rel="noopener">gemma-3-4b-it</a> | `google/gemma-3-4b-it` | 131K | Credit-metered |
-|  | <a href="https://freellms.org/models/hugging-face/qwen2-5-coder-7b-instruct/" target="_blank" rel="noopener">Qwen2.5-Coder-7B-Instruct</a> | `Qwen/Qwen2.5-Coder-7B-Instruct` | 131K | Credit-metered |
+| Hugging Face | <a href="https://freellms.org/models/hugging-face/meta-llama-3-1-8b-instruct" target="_blank" rel="noopener">Meta-Llama-3.1-8B-Instruct</a> | `meta-llama/Llama-3.1-8B-Instruct` | 128K | Credit-metered |
+|  | <a href="https://freellms.org/models/hugging-face/gemma-3-4b-it" target="_blank" rel="noopener">gemma-3-4b-it</a> | `google/gemma-3-4b-it` | 131K | Credit-metered |
+|  | <a href="https://freellms.org/models/hugging-face/qwen2-5-coder-7b-instruct" target="_blank" rel="noopener">Qwen2.5-Coder-7B-Instruct</a> | `Qwen/Qwen2.5-Coder-7B-Instruct` | 131K | Credit-metered |
 | Agnes AI | agnes-3.0-flash | `agnes-3.0-flash` | 256K | Dynamic (30 RPM) |
 |  | agnes-2.5-flash | `agnes-2.5-flash` | 256K | Dynamic (30 RPM) |
 |  | agnes-video-2.5-flash | `agnes-video-2.5-flash` | 4K | 2 RPM |
-| Alibaba Cloud Model Studio | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-max/" target="_blank" rel="noopener">Qwen3-Max</a> | `qwen3-max` | 128K | Tiered by region |
-|  | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-plus/" target="_blank" rel="noopener">Qwen3-Plus</a> | `qwen3-plus` | 1M | Tiered by region |
-|  | <a href="https://freellms.org/models/alibaba-cloud-model-studio/qwen3-vl-plus/" target="_blank" rel="noopener">Qwen3-VL-Plus</a> | `qwen3-vl-plus` | 128K | Tiered by region |
+| Alibaba Cloud Model Studio | Qwen3-Max | `qwen3-max` | 128K | Tiered by region |
+|  | Qwen3-Plus | `qwen3-plus` | 1M | Tiered by region |
+|  | Qwen3-VL-Plus | `qwen3-vl-plus` | 128K | Tiered by region |
 | Gonka Broker | zai-org/GLM-5.3-Flash | `zai-org-glm-5-3-flash` | 400K | ~1M tokens/month (shared, varies by model) |
 |  | deepseek-ai/DeepSeek-V4-Flash-0731 | `deepseek-ai-deepseek-v4-flash-0731` | 400K | ~1M tokens/month (shared, varies by model) |
 |  | MiniMaxAI/MiniMax-M2.7 | `minimaxai-minimax-m2-7` | 200K | ~1M tokens/month (shared, varies by model) |
-| Z AI (Zhipu AI) | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash/" target="_blank" rel="noopener">GLM-4.7-Flash</a> | `glm-4.7-flash` | 200K | 1 concurrent request |
-|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener">GLM-4.5-Flash</a> | `glm-4.5-flash` | 128K | 1 concurrent request |
-|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-6v-flash/" target="_blank" rel="noopener">GLM-4.6V-Flash</a> | `glm-4.6v-flash` | 128K | 1 concurrent request |
-| SambaNova | <a href="https://freellms.org/models/sambanova/deepseek-v3-1/" target="_blank" rel="noopener">DeepSeek-V3.1</a> | `DeepSeek-V3.1` | 128K | 20 RPM, 20 RPD, 200K TPD |
-|  | <a href="https://freellms.org/models/sambanova/deepseek-v3-2-preview/" target="_blank" rel="noopener">DeepSeek-V3.2 (Preview)</a> | `DeepSeek-V3.2` | 128K | 20 RPM, 20 RPD, 200K TPD |
-|  | <a href="https://freellms.org/models/sambanova/minimax-m2-7/" target="_blank" rel="noopener">MiniMax-M2.7</a> | `MiniMax-M2.7` | 128K | 20 RPM, 20 RPD, 200K TPD |
+| Z AI (Zhipu AI) | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash" target="_blank" rel="noopener">GLM-4.7-Flash</a> | `glm-4.7-flash` | 200K | 1 concurrent request |
+|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-5-flash" target="_blank" rel="noopener">GLM-4.5-Flash</a> | `glm-4.5-flash` | 128K | 1 concurrent request |
+|  | <a href="https://freellms.org/models/z-ai-zhipu-ai/glm-4-6v-flash" target="_blank" rel="noopener">GLM-4.6V-Flash</a> | `glm-4.6v-flash` | 128K | 1 concurrent request |
+| SambaNova | <a href="https://freellms.org/models/sambanova/deepseek-v3-1" target="_blank" rel="noopener">DeepSeek-V3.1</a> | `DeepSeek-V3.1` | 128K | 20 RPM, 20 RPD, 200K TPD |
+|  | <a href="https://freellms.org/models/sambanova/deepseek-v3-2-preview" target="_blank" rel="noopener">DeepSeek-V3.2 (Preview)</a> | `DeepSeek-V3.2` | 128K | 20 RPM, 20 RPD, 200K TPD |
+|  | <a href="https://freellms.org/models/sambanova/minimax-m2-7" target="_blank" rel="noopener">MiniMax-M2.7</a> | `MiniMax-M2.7` | 128K | 20 RPM, 20 RPD, 200K TPD |
 | SiliconFlow | XingChenAGI/Xing4.0-29B | `xingchenagi-xing4-0-29b` | N/A | See provider |
 |  | tencent/Hunyuan-MT-7B | `tencent-hunyuan-mt-7b` | N/A | See provider |
-| xAI | <a href="https://freellms.org/models/xai/grok-4-3/" target="_blank" rel="noopener">grok-4.3</a> | `grok-4-3` | 1M | Credit-based |
-|  | <a href="https://freellms.org/models/xai/grok-4-1-fast/" target="_blank" rel="noopener">grok-4.1-fast</a> | `grok-4-1-fast` | 2M | Credit-based |
-|  | <a href="https://freellms.org/models/xai/grok-3-mini/" target="_blank" rel="noopener">grok-3-mini</a> | `grok-3-mini` | 131K | Credit-based |
-| Chutes.ai | <a href="https://freellms.org/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener">DeepSeek-R1</a> | `deepseek-ai/DeepSeek-R1` | 131K | Community-powered, no hard cap |
-|  | <a href="https://freellms.org/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Community-powered, no hard cap |
-| Glhf.chat | <a href="https://freellms.org/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Unlimited for free models |
-|  | <a href="https://freellms.org/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/" target="_blank" rel="noopener">Mixtral 8x7B</a> | `mistralai/Mixtral-8x7B-Instruct-v0.1` | 32K | Unlimited for free models |
-| AI21 Labs | <a href="https://freellms.org/models/ai21-labs/jamba-large-1-7/" target="_blank" rel="noopener">Jamba Large 1.7</a> | `jamba-large-1.7` | 256K | 200 RPM, 10 RPS |
-|  | <a href="https://freellms.org/models/ai21-labs/jamba-mini-2/" target="_blank" rel="noopener">Jamba Mini 2</a> | `jamba-mini-2` | 256K | 200 RPM, 10 RPS |
-| DeepSeek | <a href="https://freellms.org/models/deepseek/deepseek-chat-v3-2/" target="_blank" rel="noopener">deepseek-chat (V3.2)</a> | `deepseek-chat` | 128K | Dynamic |
-|  | <a href="https://freellms.org/models/deepseek/deepseek-reasoner-r1/" target="_blank" rel="noopener">deepseek-reasoner (R1)</a> | `deepseek-reasoner` | 128K | Dynamic |
-| Nscale | <a href="https://freellms.org/models/nscale/llama-3-3-70b-instruct/" target="_blank" rel="noopener">Llama-3.3-70B-Instruct</a> | `llama-3-3-70b-instruct` | 128K | Fair-use |
-|  | <a href="https://freellms.org/models/nscale/deepseek-r1-distill-llama-70b/" target="_blank" rel="noopener">DeepSeek-R1-Distill-Llama-70B</a> | `deepseek-r1-distill-llama-70b` | 128K | Fair-use |
-| Nebius | <a href="https://freellms.org/models/nebius/qwen3-235b-a22b/" target="_blank" rel="noopener">Qwen3-235B-A22B</a> | `Qwen/Qwen3-235B-A22B` | 128K | Tier-based |
+| xAI | grok-4.3 | `grok-4-3` | 1M | Credit-based |
+|  | grok-4.1-fast | `grok-4-1-fast` | 2M | Credit-based |
+|  | grok-3-mini | `grok-3-mini` | 131K | Credit-based |
+| Chutes.ai | <a href="https://freellms.org/models/chutes-ai/deepseek-ai-deepseek-r1" target="_blank" rel="noopener">DeepSeek-R1</a> | `deepseek-ai/DeepSeek-R1` | 131K | Community-powered, no hard cap |
+|  | <a href="https://freellms.org/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Community-powered, no hard cap |
+| Glhf.chat | <a href="https://freellms.org/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2" target="_blank" rel="noopener">Llama 3.1 70B</a> | `meta-llama/Meta-Llama-3.1-70B-Instruct` | 131K | Unlimited for free models |
+|  | <a href="https://freellms.org/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1" target="_blank" rel="noopener">Mixtral 8x7B</a> | `mistralai/Mixtral-8x7B-Instruct-v0.1` | 32K | Unlimited for free models |
+| AI21 Labs | Jamba Large 1.7 | `jamba-large-1.7` | 256K | 200 RPM, 10 RPS |
+|  | Jamba Mini 2 | `jamba-mini-2` | 256K | 200 RPM, 10 RPS |
+| DeepSeek | deepseek-chat (V3.2) | `deepseek-chat` | 128K | Dynamic |
+|  | deepseek-reasoner (R1) | `deepseek-reasoner` | 128K | Dynamic |
+| Nscale | Llama-3.3-70B-Instruct | `llama-3-3-70b-instruct` | 128K | Fair-use |
+|  | DeepSeek-R1-Distill-Llama-70B | `deepseek-r1-distill-llama-70b` | 128K | Fair-use |
+| Nebius | Qwen3-235B-A22B | `Qwen/Qwen3-235B-A22B` | 128K | Tier-based |
 <!-- END_BEST_MODELS -->
 
 
@@ -291,17 +290,30 @@ export ANTHROPIC_API_KEY=""                       # 空にする必要あり
 <!-- BEGIN_TOP_MODELS -->
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 3.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3.3T tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 737.6B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 685.8B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 446.0B tokens |
-| <a href="https://freellms.org/providers/groq/" target="_blank" rel="noopener">GPT-OSS 120B</a> | Groq | 131K | 440.5B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 347.3B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (free)</a> | OpenRouter | 256K | 216.8B tokens |
-| <a href="https://freellms.org/providers/openrouter/" target="_blank" rel="noopener">Recursive: Flint (free)</a> | OpenRouter | 262K | 191.9B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 3.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3.3T tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 737.6B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 685.8B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 446.0B tokens |
+| <a href="https://freellms.org/providers/groq" target="_blank" rel="noopener">GPT-OSS 120B</a> | Groq | 131K | 440.5B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 347.3B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (free)</a> | OpenRouter | 256K | 216.8B tokens |
+| <a href="https://freellms.org/providers/openrouter" target="_blank" rel="noopener">Recursive: Flint (free)</a> | OpenRouter | 262K | 191.9B tokens |
 <!-- END_TOP_MODELS -->
+
+## このリポジトリのツールキット
+
+上の表は入口にすぎません。リポジトリには、ここに載せた無料エンドポイントでそのまま動くデータファイルとスターターも含まれています。
+
+| リソース | 内容 | 開く |
+|:---|:---|:---|
+| 📊 データ | `data/providers.json` と `data/models.json` — freellms.org カタログの Base URL、API キーページ、コンテキスト長、制限、検証フラグ | [`data/`](data/) |
+| 🧩 プロトコル対応表 | Chat Completions、Responses、Gemini ネイティブ、Cloudflare run API の対応状況と、各行の検証に使ったモデル | [`docs/compatibility.md`](docs/compatibility.md) |
+| 🤖 エージェントスキル | `skills/freellms/SKILL.md` — AI アシスタントがこのリポジトリから無料 LLM の質問に答えるためのスキル | [`skills/freellms/SKILL.md`](skills/freellms/SKILL.md) |
+| 🧱 フレームワーク入門 | コピーして使える 9 本のガイド: LangChain（Python / JS）、LlamaIndex、LiteLLM、Pydantic AI、OpenAI Agents SDK、Vercel AI SDK、CrewAI、smolagents | [`code-examples/frameworks/`](code-examples/frameworks/README.md) |
+| 🛠️ スターターアプリ | 単一ファイルの Python アプリ 6 本: コミットメッセージ、コードレビュー、リリースノート、JSON 抽出、RSS ダイジェスト、ドキュメント検索 | [`apps/`](apps/README.md) |
+| 📝 リポジトリ文書 | 変更履歴、コントリビューションガイド、行動規範、セキュリティポリシー | [`CHANGELOG.md`](CHANGELOG.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
 ---
 
@@ -309,20 +321,35 @@ export ANTHROPIC_API_KEY=""                       # 空にする必要あり
 
 ```
 freellms/
-├── README.md              ← 完全なプロバイダーディレクトリとコード例
-├── README.zh-CN.md        ← 簡体字中国語訳
-├── README.zh-TW.md        ← 繁体字中国語訳
-├── README.ja.md           ← 日本語訳
-├── README.ko.md           ← 韓国語訳
-├── README.es.md           ← スペイン語訳
-├── README.la.md           ← ラテン語訳
-├── code-examples/          ← すぐに使える設定スニペット
+├── README.md                    ← 完全なプロバイダーディレクトリとコード例
+├── README.zh-CN.md              ← 簡体字中国語訳
+├── README.zh-TW.md              ← 繁体字中国語訳
+├── README.ja.md                 ← 日本語訳
+├── README.ko.md                 ← 韓国語訳
+├── README.es.md                 ← スペイン語訳
+├── README.la.md                 ← ラテン語訳
+├── data/
+│   ├── providers.json           ← プロバイダーカタログ（Base URL、API キーページ、階層、プロトコル）
+│   └── models.json              ← モデルカタログ（コンテキスト、制限、スコア、検証状態）
+├── docs/
+│   └── compatibility.md         ← プロトコル対応表（Chat Completions、Responses、Gemini…）
+├── skills/
+│   └── freellms/SKILL.md        ← 無料 LLM の質問に答えるエージェントスキル
+├── code-examples/
 │   ├── claude-code.md
 │   ├── cursor.md
-│   └── codex.md
-├── assets/                 ← 静的アセット（プロバイダーロゴのマーキー）
-├── .github/                ← Issue/PRテンプレートとスポンサー設定
-└── LICENSE                 ← MIT
+│   ├── codex.md
+│   └── frameworks/              ← 9 本のフレームワーク入門（LangChain、LlamaIndex、LiteLLM…）
+├── apps/                        ← 単一ファイルのスターターアプリ 6 本（commit-msg、code-review…）
+├── scripts/
+│   └── validate_repo.py         ← リポジトリの整合性チェック
+├── assets/                      ← 静的アセット（プロバイダーロゴのマーキー）
+├── .github/                     ← Issue/PR テンプレート、ワークフロー、スポンサー設定
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+└── LICENSE                      ← MIT
 ```
 
 > 330 モデルを収録し毎日更新される完全な構造化データセットは、**<a href="https://freellms.org" target="_blank" rel="noopener">freellms.org</a>** でご覧ください。
@@ -393,10 +420,9 @@ freellms/
 ## リンク
 
 - 🌐 **ライブサイト**: <a href="https://freellms.org" target="_blank" rel="noopener">freellms.org</a> — 検索、比較、プレイグラウンド、設定生成
-- 🔑 **APIキーディレクトリ**: <a href="https://freellms.org/free-llm-api-keys/" target="_blank" rel="noopener">freellms.org/free-llm-api-keys/</a>
-- ⚙️ **設定ジェネレーター**: <a href="https://freellms.org/config/" target="_blank" rel="noopener">freellms.org/config/</a>
-- 🎮 **プレイグラウンド**: <a href="https://freellms.org/playground/" target="_blank" rel="noopener">freellms.org/playground/</a>
-- 📊 **モデル比較**: <a href="https://freellms.org/compare/" target="_blank" rel="noopener">freellms.org/compare/</a>
+- 🔑 **APIキーディレクトリ**: <a href="https://freellms.org/free-llm-api-keys" target="_blank" rel="noopener">freellms.org/free-llm-api-keys</a>
+- ⚙️ **設定ジェネレーター**: <a href="https://freellms.org/config" target="_blank" rel="noopener">freellms.org/config</a>
+- 📊 **モデル比較**: <a href="https://freellms.org/compare" target="_blank" rel="noopener">freellms.org/compare</a>
 
 ## ライセンス
 

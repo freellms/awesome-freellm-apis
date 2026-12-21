@@ -59,4 +59,4 @@ export ANTHROPIC_API_KEY=""
 
 ## More Configs
 
-Visit [freellms.org/config/claude-code/](https://freellms.org/config/claude-code/) for the interactive config generator with all 426 free models.
+Visit [freellms.org/config/#claude-code](https://freellms.org/config/#claude-code) for the interactive config generator with all 426 free models.

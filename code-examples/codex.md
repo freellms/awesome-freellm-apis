@@ -72,4 +72,4 @@ Codex CLI works best with models that support:
 
 ## More Configs
 
-Visit [freellms.org/config/codex/](https://freellms.org/config/codex/) for the interactive config generator.
+Visit [freellms.org/config/#codex](https://freellms.org/config/#codex) for the interactive config generator.
