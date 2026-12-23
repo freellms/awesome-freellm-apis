@@ -168,6 +168,7 @@ Providers that periodically renew free credits.
 | Provider | Free Models | Credit Model | Max Context | Modalities | Get API Key |
 |---|---|---|---|---|---|
 | OpenRouter | 26 | Free tier + $10 topup → 1K RPD | 1M | audio, code, embeddings, image, reasoning, rerank, speech, text, video | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">→</a> |
+| X-APIKEY | 2 | Daily Free Token check-in (CAPTCHA): 100 requests/day + 3M tokens/model/day | 1M | image, reasoning, speech, text, vision | <a href="https://x-apikey.com/free-token" target="_blank" rel="noopener">→</a> |
 <!-- END_RENEWABLE -->
 
 ## Quick Reference — Base URLs & API Keys
@@ -204,6 +205,7 @@ Providers that periodically renew free credits.
 | DeepSeek | `https://api.deepseek.com/v1` | <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener">Get Key →</a> | Registration |
 | Nscale | `https://inference.api.nscale.com/v1` | <a href="https://console.nscale.com/" target="_blank" rel="noopener">Get Key →</a> | Registration |
 | Nebius | `https://api.studio.nebius.com/v1` | <a href="https://studio.nebius.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> | Registration |
+| X-APIKEY | `https://api.x-apikey.com/v1` | <a href="https://x-apikey.com/free-token" target="_blank" rel="noopener">Get Key →</a> | No |
 <!-- END_QUICK_REF -->
 
 ## Best Free Models by Provider
