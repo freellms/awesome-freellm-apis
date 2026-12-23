@@ -5,8 +5,8 @@
   "repository": "https://github.com/freellms/awesome-freellm-apis",
   "license": "MIT",
   "schema_version": 1,
-  "generated_on": "2026-12-21",
-  "count": 23,
+  "generated_on": "2026-12-23",
+  "count": 24,
   "fields": {
     "slug": "short id, also the /providers/<slug> path on freellms.org",
     "tier": "permanent (ongoing free tier) or quota (recurring allowance)",
@@ -606,6 +606,34 @@
       ],
       "page": "https://freellms.org/providers/siliconflow",
       "protocol_test_model": "Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "slug": "x-apikey",
+      "name": "X-APIKEY",
+      "type": "Gateway",
+      "tier": "quota",
+      "tier_label": "Renewable Free Token",
+      "tagline": "X-APIKEY is an OpenAI-compatible gateway for LLMs, 4K image generation, XVoice Studio TTS/STT and a B2B digital catalog; a daily Free Token check-in unlocks 100 requests/day and 3,000,000 tokens/model/day for two models.",
+      "base_url": "https://api.x-apikey.com/v1",
+      "key_url": "https://x-apikey.com/free-token",
+      "docs_url": "https://x-apikey.com/api/pricing",
+      "openai_compatible": true,
+      "credit_card_required": false,
+      "phone_required": "No",
+      "capabilities": [
+        "text",
+        "reasoning",
+        "image",
+        "audio",
+        "speech",
+        "vision"
+      ],
+      "models_count": 2,
+      "verified_protocols": [
+        "openai_chat_completions"
+      ],
+      "page": "https://x-apikey.com/free-token",
+      "protocol_test_model": "deepseek-v4.1-flash-1017"
     }
   ]
 }

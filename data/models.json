@@ -5,8 +5,8 @@
   "repository": "https://github.com/freellms/awesome-freellm-apis",
   "license": "MIT",
   "schema_version": 1,
-  "generated_on": "2026-12-21",
-  "count": 350,
+  "generated_on": "2026-12-23",
+  "count": 352,
   "fields": {
     "model_id": "value to send as `model` in API requests",
     "context_tokens": "context window in tokens when published",
@@ -7072,6 +7072,46 @@
       "released": "Jan 19, 2026",
       "status": "Online",
       "page": "https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash"
+    },
+    {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "X-APIKEY",
+      "provider_slug": "x-apikey",
+      "model_id": "deepseek-v4.1-flash-1017",
+      "context": "1M",
+      "context_tokens": 1000000,
+      "max_output": "384K",
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "100 requests/day, 3,000,000 tokens/model/day (Free Token check-in)",
+      "weekly_usage": null,
+      "released": null,
+      "status": "Online",
+      "page": "https://x-apikey.com/free-token"
+    },
+    {
+      "name": "hy4-flash",
+      "provider": "X-APIKEY",
+      "provider_slug": "x-apikey",
+      "model_id": "hy4-flash",
+      "context": "1M",
+      "context_tokens": 1000000,
+      "max_output": "384K",
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "100 requests/day, 3,000,000 tokens/model/day (Free Token check-in)",
+      "weekly_usage": null,
+      "released": null,
+      "status": "Online",
+      "page": "https://x-apikey.com/free-token"
     }
   ]
 }
