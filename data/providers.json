@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 23,
+  "count": 24,
   "fields": {
     "slug": "short id, also the /providers/<slug> path on freellms.org",
     "tier": "permanent (ongoing free tier) or quota (recurring allowance)",
@@ -606,6 +606,38 @@
       ],
       "page": "https://freellms.org/providers/siliconflow",
       "protocol_test_model": "Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "slug": "wireseal",
+      "name": "Wireseal",
+      "type": "Gateway",
+      "tier": "permanent",
+      "tier_label": "Permanent Free",
+      "tagline": "Open-source OpenAI, Anthropic (/v1/messages), Responses, and MCP gateway unifying 41 recurring zero-card free BYOK/OAuth providers with 0% markup and Ed25519 receipts.",
+      "base_url": "https://api.wireseal.dev/v1",
+      "key_url": "https://wireseal.dev/keys",
+      "docs_url": "https://wireseal.dev/developers",
+      "openai_compatible": true,
+      "credit_card_required": false,
+      "phone_required": "No",
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision",
+        "image",
+        "audio",
+        "embedding",
+        "rerank",
+        "video"
+      ],
+      "models_count": 6,
+      "verified_protocols": [
+        "openai_chat_completions",
+        "openai_responses",
+        "anthropic_messages"
+      ],
+      "page": null,
+      "protocol_test_model": "wireseal/never-stop"
     }
   ]
 }
