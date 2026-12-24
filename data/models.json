@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 350,
+  "count": 356,
   "fields": {
     "model_id": "value to send as `model` in API requests",
     "context_tokens": "context window in tokens when published",
@@ -7072,6 +7072,130 @@
       "released": "Jan 19, 2026",
       "status": "Online",
       "page": "https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash"
+    },
+    {
+      "name": "wireseal/never-stop",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "wireseal/never-stop",
+      "context": "1M",
+      "context_tokens": 1048576,
+      "max_output": "64K",
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "120 RPM (cross-provider free failover)",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "GPT-6.2 Sol (via Wireseal)",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "openai/gpt-6.2-sol",
+      "context": "1M",
+      "context_tokens": 1048576,
+      "max_output": "64K",
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "Upstream zero-card free tier",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "Gemini Helium (via Wireseal)",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "google/gemini-helium",
+      "context": "1M",
+      "context_tokens": 1048576,
+      "max_output": "64K",
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "Upstream zero-card free tier",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 (via Wireseal)",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "context": "1M",
+      "context_tokens": 1000000,
+      "max_output": "64K",
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "9-pool ZDR zero-card free tier",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "GLM-5.3 Free (via Wireseal)",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "z-ai/glm-5.3:free",
+      "context": "1M",
+      "context_tokens": 1048576,
+      "max_output": "64K",
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "Upstream zero-card free tier",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "Gemma 4 31B IT (via Wireseal)",
+      "provider": "Wireseal",
+      "provider_slug": "wireseal",
+      "model_id": "google/gemma-4-31b-it:free",
+      "context": "128K",
+      "context_tokens": 131072,
+      "max_output": "32K",
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "free_tier_listing": true,
+      "verified": true,
+      "score": null,
+      "rate_limit": "Upstream zero-card free tier",
+      "weekly_usage": null,
+      "released": "Dec 2026",
+      "status": "Online",
+      "page": null
     }
   ]
 }
