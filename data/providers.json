@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 23,
+  "count": 24,
   "fields": {
     "slug": "short id, also the /providers/<slug> path on freellms.org",
     "tier": "permanent (ongoing free tier) or quota (recurring allowance)",
@@ -606,6 +606,31 @@
       ],
       "page": "https://freellms.org/providers/siliconflow",
       "protocol_test_model": "Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "slug": "supertoken",
+      "name": "SuperToken",
+      "type": "API Provider",
+      "tier": "permanent",
+      "tier_label": "Permanent Free",
+      "tagline": "OpenAI- and Anthropic-compatible prepaid AI API marketplace with permanent free models and 50+ pay-as-you-go models.",
+      "base_url": "https://std.ai.id/v1",
+      "key_url": "https://std.ai.id",
+      "docs_url": "https://std.ai.id/docs",
+      "openai_compatible": true,
+      "credit_card_required": false,
+      "phone_required": null,
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "models_count": 2,
+      "verified_protocols": [
+        "openai_chat_completions",
+        "anthropic_messages"
+      ],
+      "page": null,
+      "protocol_test_model": "st/deepseek-v4.1-flash-free"
     }
   ]
 }
