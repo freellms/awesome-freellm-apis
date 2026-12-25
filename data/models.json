@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 350,
+  "count": 352,
   "fields": {
     "model_id": "value to send as `model` in API requests",
     "context_tokens": "context window in tokens when published",
@@ -7072,6 +7072,46 @@
       "released": "Jan 19, 2026",
       "status": "Online",
       "page": "https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash (Free)",
+      "provider": "SuperToken",
+      "provider_slug": "supertoken",
+      "model_id": "st/deepseek-v4.1-flash-free",
+      "context": null,
+      "context_tokens": null,
+      "max_output": null,
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": false,
+      "score": null,
+      "rate_limit": "See https://std.ai.id/pricing",
+      "weekly_usage": null,
+      "released": null,
+      "status": "Online",
+      "page": null
+    },
+    {
+      "name": "MiniMax M2.7 (Free)",
+      "provider": "SuperToken",
+      "provider_slug": "supertoken",
+      "model_id": "st/MiniMaxAI/MiniMax-M2.7:FREE",
+      "context": null,
+      "context_tokens": null,
+      "max_output": null,
+      "modalities": [
+        "text"
+      ],
+      "free_tier_listing": true,
+      "verified": false,
+      "score": null,
+      "rate_limit": "See https://std.ai.id/pricing",
+      "weekly_usage": null,
+      "released": null,
+      "status": "Online",
+      "page": null
     }
   ]
 }
