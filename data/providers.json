@@ -613,7 +613,7 @@
       "type": "API Provider",
       "tier": "permanent",
       "tier_label": "Permanent Free",
-      "tagline": "Open LLM inference marketplace and unified gateway offering permanent free-tier 1M-context reasoning models alongside 120+ marketplace models via OpenAI, Anthropic, and Gemini compatible endpoints.",
+      "tagline": "Open LLM inference marketplace and unified gateway offering permanent free-tier 1M-context reasoning models alongside 80+ marketplace models via OpenAI, Anthropic, and Gemini compatible endpoints.",
       "base_url": "https://inferdex.dev/v1",
       "key_url": "https://inferdex.dev/signup",
       "docs_url": "https://inferdex.dev/docs",
@@ -625,13 +625,13 @@
         "reasoning",
         "tools"
       ],
-      "models_count": 2,
+      "models_count": 1,
       "verified_protocols": [
         "openai_chat_completions",
         "anthropic_messages"
       ],
       "page": "https://freellms.org/providers/inferdex",
-      "protocol_test_model": "inferdex/muse-glimmer-1.5:free"
+      "protocol_test_model": "inferdex/muse-ember-1.1:free"
     }
   ]
 }

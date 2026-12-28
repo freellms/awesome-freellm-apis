@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 352,
+  "count": 351,
   "fields": {
     "model_id": "value to send as `model` in API requests",
     "context_tokens": "context window in tokens when published",
@@ -7072,27 +7072,6 @@
       "released": "Jan 19, 2026",
       "status": "Online",
       "page": "https://freellms.org/models/z-ai-zhipu-ai/glm-4-7-flash"
-    },
-    {
-      "name": "Muse Glimmer 1.5 Free",
-      "provider": "InferDex",
-      "provider_slug": "inferdex",
-      "model_id": "inferdex/muse-glimmer-1.5:free",
-      "context": "1M",
-      "context_tokens": 1048570,
-      "max_output": "65K",
-      "modalities": [
-        "text",
-        "reasoning"
-      ],
-      "free_tier_listing": true,
-      "verified": true,
-      "score": null,
-      "rate_limit": "100M tokens/day, 1 concurrent request",
-      "weekly_usage": null,
-      "released": "Dec 18, 2026",
-      "status": "Online",
-      "page": "https://freellms.org/models/inferdex/muse-glimmer-1-5-free"
     },
     {
       "name": "Muse Ember 1.1 Free",
