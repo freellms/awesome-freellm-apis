@@ -6,7 +6,7 @@
   "license": "MIT",
   "schema_version": 1,
   "generated_on": "2026-12-21",
-  "count": 23,
+  "count": 24,
   "fields": {
     "slug": "short id, also the /providers/<slug> path on freellms.org",
     "tier": "permanent (ongoing free tier) or quota (recurring allowance)",
@@ -606,6 +606,32 @@
       ],
       "page": "https://freellms.org/providers/siliconflow",
       "protocol_test_model": "Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "slug": "inferdex",
+      "name": "InferDex",
+      "type": "API Provider",
+      "tier": "permanent",
+      "tier_label": "Permanent Free",
+      "tagline": "Open LLM inference marketplace and unified gateway offering permanent free-tier 1M-context reasoning models alongside 80+ marketplace models via OpenAI, Anthropic, and Gemini compatible endpoints.",
+      "base_url": "https://inferdex.dev/v1",
+      "key_url": "https://inferdex.dev/signup",
+      "docs_url": "https://inferdex.dev/docs",
+      "openai_compatible": true,
+      "credit_card_required": false,
+      "phone_required": "No",
+      "capabilities": [
+        "text",
+        "reasoning",
+        "tools"
+      ],
+      "models_count": 1,
+      "verified_protocols": [
+        "openai_chat_completions",
+        "anthropic_messages"
+      ],
+      "page": "https://freellms.org/providers/inferdex",
+      "protocol_test_model": "inferdex/muse-ember-1.1:free"
     }
   ]
 }
